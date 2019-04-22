@@ -32,6 +32,8 @@ There is more performance work than what our limited resources can handle. Hence
 
 1. Initial shader compilation jank on flutter_gallery [#813](https://github.com/flutter/flutter/issues/813); depend on [#31442](https://github.com/flutter/flutter/issues/31442)
 
+1. Slow bezier paths [#27453](https://github.com/flutter/flutter/issues/27453); see also [this comment](https://github.com/flutter/flutter/issues/17889#issuecomment-481522189)
+
 1. Raster cache option for rotation [#24627](https://github.com/flutter/flutter/issues/24627); part of [#27952](https://github.com/flutter/flutter/issues/27952)
 
 1. Show GPU thread times in Flutter Inspector IDE plugin [#31444](https://github.com/flutter/flutter/issues/31444)
