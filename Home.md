@@ -22,7 +22,7 @@ There is more performance work than what our limited resources can handle. Hence
 
 1. Measure engine size [#31498](https://github.com/flutter/flutter/issues/31498)
 
-1. OOM crash [#28307](https://github.com/flutter/flutter/issues/28037), [#29007](https://github.com/flutter/flutter/issues/29007)
+1. OOM crash [#31303](https://github.com/flutter/flutter/issues/31303), [#28307](https://github.com/flutter/flutter/issues/28037), [#29007](https://github.com/flutter/flutter/issues/29007)
 
 1. Correct first frame waiting in flutter driver tests [#31442](https://github.com/flutter/flutter/issues/31442)
 
