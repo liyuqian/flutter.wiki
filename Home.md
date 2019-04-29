@@ -4,11 +4,11 @@ Highly summarized and numerical statuses.
 * https://flutter-dashboard.appspot.com/benchmarks.html
   * [TODO] auto-regression alerts
 * [TODO] issue count dashboard
-  * "severe: performance" + "TODAY"
-  * "severe: performance" + "severe: regression"
-  * "severe: performance" + "severe: customer blocker"
-  * "severe: performance" + "severe: customer critical"
-  * "severe: performance"
+  * ["severe: performance" + "TODAY"](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22severe%3A+performance%22+label%3A%22%E2%9A%A0+TODAY%22+)
+  * ["severe: performance" + "severe: regression"](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22severe%3A+performance%22+label%3A%22severe%3A+regression%22+)
+  * "[severe: performance" + "severe: customer blocker"](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22severe%3A+performance%22+label%3A%22severe%3A+customer+blocker%22+)
+  * ["severe: performance" + "severe: customer critical"](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22severe%3A+performance%22+label%3A%22severe%3A+customer+critical%22+)
+  * ["severe: performance"](https://github.com/flutter/flutter/labels/severe%3A%20performance)
 * [TODO] infra perf
   * flakiness
   * test time
